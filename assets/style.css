@@ -58,7 +58,7 @@ nav.main>a:hover,nav.main .dd>button:hover{background:var(--soft)}
 .drawer details a{display:block;padding:10px 8px;text-decoration:none;color:var(--ink);border-radius:8px}.drawer details a:active{background:var(--soft)}
 .drawer>.panel>a.l{display:block;padding:16px 4px;font-weight:700;font-size:17px;text-decoration:none;color:var(--bb);border-bottom:1px solid var(--line)}
 .drawer .btn{width:100%;margin-top:18px}
-@media(max-width:1060px){nav.main,.hcta .btn.ghost{display:none}.burger{display:grid}}
+@media(max-width:1060px){nav.main,.hcta .btn.ghost,.hcta .btn.sky{display:none}.burger{display:grid}}
 @media(max-width:560px){.hcta .btn{display:none}.topbar .hide-s{display:none}}
 
 /* ---------- hero ---------- */
@@ -294,3 +294,10 @@ section.soft .deep.has-aside{grid-template-columns:340px minmax(0,1fr)}section.s
 .prom h3{color:#fff;font-size:16.5px;margin:0 0 6px}.prom p{margin:0;color:#C9D3EA;font-size:14.5px}
 [id]{scroll-margin-top:110px}
 @media(max-width:860px){.prom-in{grid-template-columns:1fr}.prom{grid-template-columns:1fr}}
+/* client's original logo */
+.brandlogo img{height:46px;width:auto;mix-blend-mode:multiply}
+.drawer .brandlogo img{height:38px}
+footer .brandlogo.chip{display:inline-flex;background:#fff;border-radius:12px;padding:8px 12px;margin-bottom:16px}
+footer .brandlogo img{height:40px;mix-blend-mode:normal}
+.btn.sky{background:var(--sky);color:var(--bb);border:0}.btn.sky:hover{background:#8FD3E6}
+@media(max-width:600px){header.site .brandlogo img{height:36px}.hcta .btn.sky{display:none}}
