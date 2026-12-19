@@ -295,9 +295,9 @@ section.soft .deep.has-aside{grid-template-columns:340px minmax(0,1fr)}section.s
 [id]{scroll-margin-top:110px}
 @media(max-width:860px){.prom-in{grid-template-columns:1fr}.prom{grid-template-columns:1fr}}
 /* client's original logo */
-.brandlogo img{height:46px;width:auto;mix-blend-mode:multiply}
-.drawer .brandlogo img{height:38px}
-footer .brandlogo.chip{display:inline-flex;background:#fff;border-radius:12px;padding:8px 12px;margin-bottom:16px}
-footer .brandlogo img{height:40px;mix-blend-mode:normal}
+.brandlogo img{height:54px;width:auto}
+.drawer .brandlogo img{height:42px}
+
+footer .brandlogo img{height:56px;margin-bottom:16px}
 .btn.sky{background:var(--sky);color:var(--bb);border:0}.btn.sky:hover{background:#8FD3E6}
-@media(max-width:600px){header.site .brandlogo img{height:36px}.hcta .btn.sky{display:none}}
+@media(max-width:600px){header.site .brandlogo img{height:42px}.hcta .btn.sky{display:none}}
