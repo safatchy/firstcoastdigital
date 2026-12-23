@@ -301,3 +301,5 @@ section.soft .deep.has-aside{grid-template-columns:340px minmax(0,1fr)}section.s
 footer .brandlogo img{height:56px;margin-bottom:16px}
 .btn.sky{background:var(--sky);color:var(--bb);border:0}.btn.sky:hover{background:#8FD3E6}
 @media(max-width:600px){header.site .brandlogo img{height:42px}.hcta .btn.sky{display:none}}
+.founder-mark{width:100%;max-width:320px;aspect-ratio:1;border-radius:24px;background:linear-gradient(145deg,#fff,#E6EBEC);display:grid;place-items:center;box-shadow:0 30px 60px -30px #30449B}
+.founder-mark img{width:55%;height:auto;aspect-ratio:1;box-shadow:none;border-radius:0}
