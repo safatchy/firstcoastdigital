@@ -320,4 +320,4 @@ footer .brandlogo img{height:56px;margin-bottom:16px}
 /* header blur moved to a layer behind it, so the dropdown's own blur can see the page */
 header.site{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
 header.site::before{content:"";position:absolute;inset:0;z-index:-1;background:#ffffffeb;-webkit-backdrop-filter:saturate(1.6) blur(12px);backdrop-filter:saturate(1.6) blur(12px)}
-.mega{background:rgba(255,255,255,.88)}
+.mega{background:rgba(255,255,255,.60)}
