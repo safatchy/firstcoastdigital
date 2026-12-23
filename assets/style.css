@@ -308,3 +308,16 @@ footer .brandlogo img{height:56px;margin-bottom:16px}
 .dd::after{content:"";position:absolute;left:-10px;right:-10px;top:100%;height:14px}
 .mega{transition:opacity .18s,transform .18s,visibility 0s linear .3s}
 .dd:hover .mega,.dd:focus-within .mega{transition:opacity .18s,transform .18s,visibility 0s}
+/* frosted-glass dropdown: page shows through behind the menu */
+.mega{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border-color:rgba(255,255,255,.6)}
+.mega a:hover{background:rgba(48,68,155,.08)}
+.mega .mi{background:rgba(48,68,155,.08)}
+.mega .all{border-top-color:rgba(4,10,37,.1)}
+/* translucent (frosted) mega menu */
+.dd:hover .mega,.dd:focus-within .mega{opacity:1}
+.mega{background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%)}
+.mega a:hover{background:rgba(230,235,236,.7)}
+/* header blur moved to a layer behind it, so the dropdown's own blur can see the page */
+header.site{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+header.site::before{content:"";position:absolute;inset:0;z-index:-1;background:#ffffffeb;-webkit-backdrop-filter:saturate(1.6) blur(12px);backdrop-filter:saturate(1.6) blur(12px)}
+.mega{background:rgba(255,255,255,.88)}
