@@ -1,17 +1,16 @@
-# First Coast Digital – Website Design Preview
+# First Coast Digital – Website Copy
 
-Static HTML/CSS preview of the new firstcoastdigital.com (32 pages). For review only; the live site will be built in WordPress.
+Static HTML/CSS copy of the live site, firstcoastdigital.com. Design and content match the live WordPress pages.
 
-## View on GitHub Pages
-1. Push this folder to a GitHub repository (index.html at the top level).
-2. Settings → Pages → Source: "Deploy from a branch" → Branch: main, folder: / (root) → Save.
-3. Open the link GitHub shows (takes about a minute).
+View: https://safatchy.github.io/firstcoastdigital/
 
-Photos and client logos load from firstcoastdigital.com. If one can't load, a blue placeholder shows instead.
+## What is different here
+- Forms look the same but do not send. They point visitors to the form on the live site.
+- Photos and client logos load from firstcoastdigital.com.
 
 ## Pages
-- Core: index (home), services, industries, about, contact, blog
+- Core: index (home), services, industries, about, contact, blog, the first blog post, privacy-policy, thank-you, 404
 - Services (12): seo, local-seo, google-ads, facebook-ads, web-design, content-writing, ai-search, social-media-management, email-marketing, branding-design, app-development, marketing-automation
 - Industries (14): home-services-marketing, hvac, roofing, plumbing, electrician, pest-control, lawn-care, pool-service, contractor, water-damage-restoration, real-estate, law-firm, personal-injury-lawyer, family-law (each ends in -marketing.html)
 
-Shared files: assets/style.css, assets/site.js, assets/img/.
+Shared files: assets/base.css, assets/style.css, assets/site.js, assets/img/.

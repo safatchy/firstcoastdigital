@@ -19,7 +19,7 @@
   });
 
   // demo forms
-  document.querySelectorAll('form.lead-f').forEach(f => f.addEventListener('submit', e => {
+  document.querySelectorAll('form.lead-f-disabled').forEach(f => f.addEventListener('submit', e => {
     e.preventDefault(); const m = f.querySelector('.okmsg'); if (m) m.style.display = 'block';
   }));
 
@@ -31,3 +31,14 @@
 
   const y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
 }
+
+// This is a copy of the live site, so forms do not send. Point visitors to the live form instead.
+document.querySelectorAll('form.wpforms-form').forEach(f => f.addEventListener('submit', e => {
+  e.preventDefault();
+  if (f.querySelector('.fcd-preview-note')) return;
+  const c = document.querySelector('link[rel=canonical]'), n = document.createElement('p');
+  n.className = 'fcd-preview-note'; n.setAttribute('role', 'status');
+  n.append('This is a preview copy, so nothing was sent. ');
+  const a = document.createElement('a'); a.href = (c ? c.href : 'https://firstcoastdigital.com/contact/') + '#contact'; a.textContent = 'Send your request on firstcoastdigital.com';
+  n.append(a); f.append(n);
+}));
