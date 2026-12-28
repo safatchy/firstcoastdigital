@@ -3,6 +3,17 @@
 .fcd .contact .wpforms-field input[type=text],.fcd .contact .wpforms-field input[type=email]{height:50px!important;padding:0 16px!important;font-size:16px!important}
 .fcd .contact .wpforms-field textarea{height:120px!important;min-height:120px;padding:12px 16px!important;font-size:16px!important;resize:vertical}
 .fcd .contact .wpforms-recaptcha-container{padding:8px 0 4px!important}
+.fcd .rvbar{display:flex;align-items:center;gap:18px;background:var(--bb);color:#fff;border-radius:18px;padding:18px 26px;margin-bottom:22px}
+.fcd .rvbar .big{font:900 48px/1 Roboto,sans-serif}.fcd .rvbar small{display:block;color:#C9D3EC;font-size:15px;margin-top:2px}.fcd .rvbar .btn{margin-left:auto}
+.fcd .revs .st{color:#FFC940;letter-spacing:2px;font-size:20px;line-height:1.2;display:block}
+.fcd .rvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fcd .rv{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 20px 40px -32px #30449B88}
+.fcd .rvh{display:flex;gap:12px;align-items:center;margin-bottom:12px}.fcd .rvh b{display:block;color:var(--bb);font-size:17px;line-height:1.3}.fcd .rvh small{color:var(--mut);font-size:14px}
+.fcd .rv .av{flex:none;width:46px;height:46px;border-radius:50%;background:var(--db);color:#fff;font-weight:700;display:grid;place-items:center}
+.fcd .rv p{margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--ink)}
+.fcd .rvn{text-align:center;color:var(--mut);font-size:14px;margin:18px 0 0}
+@media(max-width:900px){.fcd .rvs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -20px;padding:4px 20px 14px;scroll-padding:0 20px}.fcd .rv{flex:0 0 84%;max-width:360px;scroll-snap-align:start}}
+@media(max-width:560px){.fcd .rvbar{flex-wrap:wrap;padding:18px 20px}.fcd .rvbar .btn{width:100%;margin:4px 0 0}}
 .fcd .ordr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;position:relative}
 .fcd .ordr::before{content:"";position:absolute;top:34px;left:10%;right:10%;height:2px;background:var(--sky)}
 .fcd .ordr li{text-align:center;position:relative}
